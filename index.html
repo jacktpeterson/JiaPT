@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080808" />
+    <title>JiaPT</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <div class="music-player">
+        <button class="music-button" id="musicButton" type="button" aria-label="Play RÜFÜS">
+          <svg class="music-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 18V5l11-2v13" />
+            <circle cx="6" cy="18" r="3" />
+            <circle cx="17" cy="16" r="3" />
+          </svg>
+          <span>RÜFÜS</span>
+        </button>
+        <video
+          id="musicTrack"
+          src="rufus.mp4"
+          preload="metadata"
+          autoplay
+          playsinline
+        ></video>
+      </div>
+
+      <button class="forge-button" id="forgeButton" type="button">FORGE!</button>
+
+      <div class="portrait" id="portrait" data-stage="normal" tabindex="0" aria-label="Portrait of Jia">
+        <img class="portrait-image normal" src="Normal.JPG" alt="Portrait of Jia" />
+        <img class="portrait-image anime" src="anime.png" alt="Anime portrait of Jia" />
+        <img class="portrait-image smile" src="Smile.png" alt="Jia smiling" />
+        <img class="portrait-image devil" src="Devil.png" alt="Devil emote" />
+        <img class="portrait-image mao" src="Mao.png" alt="Mao emote" />
+        <img class="portrait-image nc" src="NC.png" alt="NC emote" />
+        <img class="portrait-image being" id="beingImage" src="Being.png" alt="Being emote" />
+      </div>
+
+      <aside class="jester-help">
+        <div class="message" id="helpMessage" role="status">
+          I'm such a brick, I can't help with that
+        </div>
+        <button
+          class="jester-button"
+          id="jesterButton"
+          type="button"
+          aria-label="Help"
+          aria-expanded="false"
+          aria-controls="helpMessage"
+        >
+          <img src="jester.png" alt="" />
+        </button>
+      </aside>
+    </main>
+
+    <script src="script.js?v=6"></script>
+  </body>
+</html>
